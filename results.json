@@ -1,0 +1,14 @@
+{
+  "reference": {
+    "auc": 0.8255197693643038,
+    "brier": 0.1602545150196065,
+    "feature_shift": 0.0048702276629817845
+  },
+  "current": {
+    "auc": 0.5339775950131901,
+    "brier": 0.3659388546576362,
+    "feature_shift": 0.9774523255882187
+  },
+  "drift_alert": true,
+  "decision": "Pause and investigate"
+}
